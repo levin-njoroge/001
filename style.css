@@ -1,0 +1,21 @@
+.orange{
+    background-color: orangered;
+    width: 650px;
+    text-align: center;
+    color: azure;
+}
+.table{
+    border-bottom: solid black;
+}
+.azure{
+    background-color: azure;
+    align-items: center;
+}
+.blue{
+    color: dodgerblue;
+}
+.line{
+    color: rgb(14, 193, 224);
+    width: 50px;
+    
+}
